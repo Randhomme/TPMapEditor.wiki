@@ -8,6 +8,10 @@ You can perform different actions by pressing specific keys when your mouse if o
   </tr></thead>
 <tbody>
   <tr>
+    <td align=right><code>Ctrl</code>+ <code>MouseWheel</code></td>
+    <td>Zoom in/out</td>
+  </tr>
+  <tr>
     <td align=right><code>H</code></td>
     <td>Hide selected objects</td>
   </tr>
