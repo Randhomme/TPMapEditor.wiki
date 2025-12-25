@@ -41,7 +41,7 @@ You can perform different actions by pressing specific keys when your mouse if o
   </tr>
   <tr>
     <td align=right><code>Alt</code>+ <code>MouseWheel</code></td>
-    <td>Rotate an object preview (if the object can be rotated)</td>
+    <td>Rotate an object preview (before placing it, and if the object can be rotated)</td>
   </tr>
   <tr>
     <td align=right><code>Alt</code>+ <code>MouseWheel</code><br>(with rotation enabled)</td>
