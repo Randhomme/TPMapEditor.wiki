@@ -1,0 +1,35 @@
+# Keyboard shortcuts
+
+You can perform `different `actions by pressing specific keys when your mouse if over the map. Here is the full list:
+<table><thead>
+  <tr>
+    <th align=center>Key combination</th>
+    <th >Action</th>
+  </tr></thead>
+<tbody>
+  <tr>
+    <td align=right><code>H</code></td>
+    <td>Hide selected objects</td>
+  </tr>
+  <tr>
+    <td align=right><code>Shift</code>+ <code>H</code></td>
+    <td>Show all objects</td>
+  </tr>
+  <tr>
+    <td align=right><code>Ctrl</code>+ <code>H</code></td>
+    <td>Toggle selected objects visibility</td>
+  </tr>
+  <tr>
+    <td align=right><code>A</code></td>
+    <td>Select all objects</td>
+  </tr>
+  <tr>
+    <td align=right><code>Shift</code>+ <code>A</code></td>
+    <td>Unselect all objects</td>
+  </tr>
+  <tr>
+    <td align=right><code>Ctrl</code>+ <code>A</code></td>
+    <td>Invert selection</td>
+  </tr>
+</tbody>
+</table>
