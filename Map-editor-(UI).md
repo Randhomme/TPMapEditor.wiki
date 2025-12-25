@@ -31,5 +31,13 @@ You can perform different actions by pressing specific keys when your mouse if o
     <td align=right><code>Ctrl</code>+ <code>A</code></td>
     <td>Invert selection</td>
   </tr>
+  <tr>
+    <td align=right><code>Alt</code>+ <code>MouseWheel</code></td>
+    <td>Rotate an object preview (if the object can be rotated)</td>
+  </tr>
+  <tr>
+    <td align=right><code>Alt</code>+ <code>MouseWheel</code><br>(with rotation enabled)</td>
+    <td>Rotate selected objects (if the objects can be rotated)</td>
+  </tr>
 </tbody>
 </table>
