@@ -1,6 +1,6 @@
 # Keyboard shortcuts
 
-You can perform `different `actions by pressing specific keys when your mouse if over the map. Here is the full list:
+You can perform different actions by pressing specific keys when your mouse if over the map. Here is the full list:
 <table><thead>
   <tr>
     <th align=center>Key combination</th>
