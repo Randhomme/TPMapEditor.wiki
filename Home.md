@@ -33,4 +33,4 @@ This tool will allow you to export the meshes used by your world object into an 
 
 ### Step 3 : Using the Python script
 Now for the fun part, we use a Python script to run Blender. Basically anything you do in Blender can be reproduced in a script. The script will create a "top down" render view of your object. The Python script should be located alongside the map editor, it's named `render_topdown.py`. To use it, you need to go to the folder where Blender is installed.
-
+UNDER CONSTRUCTION
