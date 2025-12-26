@@ -32,5 +32,12 @@ Go to https://www.blender.org/download/lts/4-5/, download the installer (or the 
 This tool will allow you to export the meshes used by your world object into an obj file, usable by Blender. To do so, open the tool, select `X mdb to 1 obj` and uncheck `Export lods`. Then click on `Open Mdb`, select your meshes and export your obj wherever you want.
 
 ### Step 3 : Using the Python script
-Now for the fun part, we use a Python script to run Blender. Basically anything you do in Blender can be reproduced in a script. The script will create a "top down" render view of your object. The Python script should be located alongside the map editor, it's named `render_topdown.py`. To use it, you need to go to the folder where Blender is installed.
-UNDER CONSTRUCTION
+Now for the fun part, we use a Python script to run Blender. Basically anything you do in Blender can be reproduced in a script. The script will create a "top down" render view of your object. You should find the script alongside the map editor, it's named `render_topdown.py`.
+
+You could run the script manually by opening a terminal in the Blender folder and typing the correct command, but I made a script for that. It's named `render_topdown_1_1.bat`. Open this file with your favorite text editor. Set the 3 variables `BLENDER_DIR`, `INPUT_DIR` and `OUTPUT_DIR` with the correct folder. `BLENDER_DIR` is where Blender.exe is located on your machine, `INPUT_DIR` is the folder where your obj files are located, and `OUTPUT_DIR` is the folder you want your new world object image to be exported to.
+What the script does is fairly simple : it loops through all the obj files of `INPUT_DIR` and run the Python script to create images in `OUTPUT_DIR`.
+
+### Step 4 : Make it work in the editor
+Finally, in `OUTPUT_DIR`, you will find an image of your object, and an XML file. The XML file is used to make 2D rotation accurate compared to 3D rotation around Z axis (3D rotation in game is around center of object, but it's different from center of image). Drag and drop the files in `ImageData/WorldObjects`, where you can already find all the world object images and the XML files.
+
+Final step : reload the world objects in the editor (`Settings>Reload>World object types`)
