@@ -55,5 +55,21 @@ You can perform different actions by pressing specific keys when your mouse if o
     <td align=right><code>Shift</code>+ <code>LeftClick</code></td>
     <td>Extend the selection in the right side list</td>
   </tr>
+  <tr>
+    <td align=right><code>Ctrl</code>+ <code>C</code></td>
+    <td>Copy the selection of object on the map</td>
+  </tr>
+  <tr>
+    <td align=right><code>Ctrl</code>+ <code>V</code></td>
+    <td>Paste the selection of object on the map</td>
+  </tr>
+  <tr>
+    <td align=right><code>Ctrl</code>+ <code>Z</code></td>
+    <td>Undo the last transform action</td>
+  </tr>
+  <tr>
+    <td align=right><code>Ctrl</code>+ <code>Shift</code> + <code>Z</code></td>
+    <td>Redo the last transform action</td>
+  </tr>
 </tbody>
 </table>
