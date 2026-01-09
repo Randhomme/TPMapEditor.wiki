@@ -6,7 +6,7 @@ This wiki's goal is to provide a full documentation about the values from the ma
 
 ## How does it work ?
 
-It uses your TPGame folder as a database. This means almost everything is loaded from your game files.
+The editor uses your TPGame folder as a database. This means almost everything is loaded from your game files.
 
 The app uses the file `AppSettings.ini`, where the game lists your directory. Here is the list of what is loaded from this file :
 - GUI TEXTURES
