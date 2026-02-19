@@ -57,11 +57,11 @@ You can perform different actions by pressing specific keys when your mouse is o
   </tr>
   <tr>
     <td align=right><code>Ctrl</code>+ <code>C</code></td>
-    <td>Copy the selection of object on the map</td>
+    <td>Copy the selection of object (map and lists)</td>
   </tr>
   <tr>
     <td align=right><code>Ctrl</code>+ <code>V</code></td>
-    <td>Paste the selection of object on the map</td>
+    <td>Paste the selection of object (map and lists)</td>
   </tr>
   <tr>
     <td align=right><code>Ctrl</code>+ <code>Z</code></td>
