@@ -1,6 +1,6 @@
 # Keyboard shortcuts
 
-You can perform different actions by pressing specific keys when your mouse if over the map. Here is the full list:
+You can perform different actions by pressing specific keys when your mouse is over the map. Here is the full list:
 <table><thead>
   <tr>
     <th align=center>Key combination</th>
@@ -45,7 +45,7 @@ You can perform different actions by pressing specific keys when your mouse if o
   </tr>
   <tr>
     <td align=right><code>Alt</code>+ <code>MouseWheel</code><br>(with rotation enabled)</td>
-    <td>Rotate selected objects (if the objects can be rotated)</td>
+    <td>Rotate selected objects</td>
   </tr>
   <tr>
     <td align=right><code>Ctrl</code>+ <code>LeftClick</code></td>
@@ -70,6 +70,18 @@ You can perform different actions by pressing specific keys when your mouse if o
   <tr>
     <td align=right><code>Ctrl</code>+ <code>Shift</code> + <code>Z</code></td>
     <td>Redo the last transform action</td>
+  </tr>
+  <tr>
+    <td align=right><code>1</code></td>
+    <td>Toggle selection</td>
+  </tr>
+  <tr>
+    <td align=right><code>2</code></td>
+    <td>Toggle move</td>
+  </tr>
+  <tr>
+    <td align=right><code>3</code></td>
+    <td>Toggle rotation</td>
   </tr>
 </tbody>
 </table>
