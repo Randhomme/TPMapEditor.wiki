@@ -29,6 +29,8 @@ I use Blender 4.5.5 for this tutorial, but it works for older version (down to 2
 Go to https://www.blender.org/download/lts/4-5/, download the installer (or the zip version), and install the thing.
 
 ### Step 2 : Download TPToolkitUI
+TPToolkitUI is available here : https://github.com/Randhomme/TPToolkitUI/releases/latest
+
 This tool will allow you to export the meshes used by your world object into a 3d file (glb or obj), usable by Blender. To do so, open the tool, go to the Mesh tab, uncheck `Export lods`, click on `X MDB to 1 3D file`. Then select your meshes, and export to an obj file wherever you want (make sure to select the obj format when exporting the file).
 
 ### Step 3 : Using the Python script
