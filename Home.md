@@ -24,8 +24,7 @@ The app also uses `String.ini` to load the strings (txt and headers).
 It is very common for a mod to add new world objects, and the map editor totally support this. By default, the editor comes with vanilla objects images, but it loads world objects from your WorldObject folder, so you can technically just change your TPGame folder in the app settings and use your new objects. However you might want to have a nice image with the correct scale to use on the editor. To do so, I included a Python script to use with Blender.
 
 ### Step 1 : Download Blender
-I use Blender 4.5.5 for this tutorial, but it works for older version (down to 2.93). I don't know about other versions.
-
+I use Blender 4.5.5 for this tutorial, but it works for older version (down to 2.93). I don't know about other versions.  
 Go to https://www.blender.org/download/lts/4-5/, download the installer (or the zip version), and install the thing.
 
 ### Step 2 : Download TPToolkitUI
