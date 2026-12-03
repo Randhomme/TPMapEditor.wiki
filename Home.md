@@ -28,8 +28,8 @@ I use Blender 4.5.5 for this tutorial, but it works for older version (down to 2
 
 Go to https://www.blender.org/download/lts/4-5/, download the installer (or the zip version), and install the thing.
 
-### Step 2 : Download TPShipToolkit v1.0.6 or later
-This tool will allow you to export the meshes used by your world object into an obj file, usable by Blender. To do so, open the tool, select `X mdb to 1 obj` and uncheck `Export lods`. Then click on `Open Mdb`, select your meshes and export your obj wherever you want.
+### Step 2 : Download TPToolkitUI
+This tool will allow you to export the meshes used by your world object into a 3d file (glb or obj), usable by Blender. To do so, open the tool, go to the Mesh tab, uncheck `Export lods`, click on `X MDB to 1 3D file`. Then select your meshes, and export to an obj file wherever you want (make sure to select the obj format when exporting the file).
 
 ### Step 3 : Using the Python script
 Now for the fun part, we use a Python script to run Blender. Basically anything you do in Blender can be reproduced in a script. The script will create a "top down" render view of your object. You should find the script alongside the map editor, it's named `render_topdown.py`.
